@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HSProjekt4.MainPage">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="25"
+        VerticalOptions="Center"
+        HorizontalOptions="Center">
+
+        <Label
+            x:Name="CounterLabel"
+            Text="0"
+            FontSize="48"
+            HorizontalOptions="Center" />
+
+        <HorizontalStackLayout Spacing="20">
+            <Button
+                Text="−"
+                FontSize="32"
+                WidthRequest="80"
+                Clicked="OnMinusClicked" />
+            <Button
+                Text="+"
+                FontSize="32"
+                WidthRequest="80"
+                Clicked="OnPlusClicked" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+
+</ContentPage>
